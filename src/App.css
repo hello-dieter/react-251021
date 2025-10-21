@@ -1,0 +1,40 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.profile-box{
+  display: flex;
+  gap:10px;
+}
+
+.item{
+  display: flex;
+  gap:2rem;
+  width:60rem;
+  padding:1rem;
+}
+
+.item:nth-child(even){
+  flex-direction: row-reverse;
+}
+
+.item img{
+  width:9rem;
+  height:9rem;
+  border-radius: 100%;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.textbox{
+  padding: 0 1rem;
+  border-radius: 0.5rem;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.textbox span{
+  color: purple;
+  font-weight: bold;
+}

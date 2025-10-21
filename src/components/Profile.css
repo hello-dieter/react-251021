@@ -1,0 +1,14 @@
+.wrap{
+    position: relative;
+}
+
+.box{
+    width:18rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    padding:1rem;
+}
+
+.box img{
+    border-radius: 50%;
+}
